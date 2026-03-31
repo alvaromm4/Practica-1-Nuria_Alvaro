@@ -1,0 +1,25 @@
+{
+  "name": "pf",
+  "version": "1.0.0",
+  "description": "Juego de Trivial con IA multijugador",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch= src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Álvaro Morazo",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/jwt": "^8.0.0",
+    "axios": "^1.13.6",
+    "bcryptjs": "^2.4.3",
+    "config": "^4.2.0",
+    "fastify": "^4.28.1",
+    "form-data": "^4.0.5",
+    "install": "^0.13.0",
+    "mongoose": "^7.6.1",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}

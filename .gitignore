@@ -1,0 +1,9 @@
+# Dependencias
+node_modules/
+
+# Configuración y claves
+config/claves.txt
+
+# Recomendado: ignorar también archivos de variables de entorno
+.env
+*.log

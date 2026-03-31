@@ -1,0 +1,30 @@
+services:
+  mongo:
+    image: mongo:6.0
+    container_name: pf_mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: pf
+
+  app:
+    build: .
+    container_name: pf_app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongo
+    environment:
+      - NODE_ENV=development
+    volumes:
+      - .:/app
+      - /app/node_modules
+    working_dir: /app
+    command: npm start
+
+volumes:
+  mongo_data:

@@ -1,0 +1,25 @@
+{
+    "server": { "port": 3000},
+    "db": { "url": "mongodb://localhost:27017/pf" },
+    "auth": { "jwtSecret": "TU_CLAVE_SECRETA_JWT" },
+    "ollama": {
+        "host": "https://api.ollama.com",
+        "key": "TU_CLAVE_API_OLLAMA",
+        "model": "qwen3.5:397b-cloud",
+        "visionModel": "qwen3.5:397b-cloud"
+    },
+    "maps": {
+        "nominatimUrl": "https://nominatim.openstreetmap.org"
+    },
+    "weather": {
+        "apiKey": "TU_CLAVE_API_WEATHER",
+        "baseUrl": "https://api.openweathermap.org/data/2.5"
+    },
+    "telegram": {
+        "botToken": "TU_TOKEN_DE_TELEGRAM"
+    },
+    "spoonacular": {
+        "apiKey": "TU_CLAVE_API_SPOONACULAR",
+        "baseUrl": "https://api.spoonacular.com"
+    }
+}
